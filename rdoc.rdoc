@@ -1,0 +1,12 @@
+This *page* is in _rdoc_.
+
+* one
+* two
+* three
+
+Fixed-width: +foobar+
+
+{Google}[http://google.com/]
+
+ This indented block will not be scanned for formatting
+ codes or directives, and spacing will be preserved.
