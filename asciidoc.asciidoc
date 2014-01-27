@@ -1,0 +1,9 @@
+This *page* is in _asciidoc_
+
++from foo import bar+
+
+http://google.com/[google]
+
+----
+from foo import bar
+----
