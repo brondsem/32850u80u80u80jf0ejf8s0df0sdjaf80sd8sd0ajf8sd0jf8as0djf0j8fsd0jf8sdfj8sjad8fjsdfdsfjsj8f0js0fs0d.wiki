@@ -1,0 +1,11 @@
+This **page** is in *reStructuredText*.
+
+`from foo import bar`
+
+Link: `google`_.
+
+.. _google: http://google.com
+
+Code::
+
+    from foo import bar
